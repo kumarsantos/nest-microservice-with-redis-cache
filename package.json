@@ -37,16 +37,22 @@
     "api-gateway",
     "api-gateway-e2e",
     "notification-service",
-    "notification-service-e2e"
+    "notification-service-e2e",
+    "product-service",
+    "product-service-e2e"
   ],
   "packageManager": "npm@11.12.1",
   "dependencies": {
+    "@nestjs/cache-manager": "^12.0.5",
     "@nestjs/common": "^12.0.0",
     "@nestjs/core": "^12.0.0",
     "@nestjs/microservices": "^12.6.3",
     "@nestjs/platform-express": "^12.0.0",
     "axios": "^1.6.0",
+    "cache-manager": "^7.2.9",
+    "cache-manager-redis-store": "^3.0.1",
     "kafkajs": "^2.2.4",
+    "redis": "^6.4.0",
     "reflect-metadata": "^0.2.0",
     "rxjs": "^7.8.0"
   }
